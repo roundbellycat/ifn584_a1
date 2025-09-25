@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LineUpGame", "LineUpGame\LineUpGame.csproj", "{B674AC9D-D860-4300-BE90-6E5C63B495CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B674AC9D-D860-4300-BE90-6E5C63B495CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B674AC9D-D860-4300-BE90-6E5C63B495CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B674AC9D-D860-4300-BE90-6E5C63B495CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B674AC9D-D860-4300-BE90-6E5C63B495CD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01139C3D-01B9-4EB0-A1DD-E055BDE22DEA}
+	EndGlobalSection
+EndGlobal

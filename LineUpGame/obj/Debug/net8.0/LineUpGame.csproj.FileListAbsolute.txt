@@ -1,0 +1,14 @@
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\obj\Debug\net8.0\LineUpGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\obj\Debug\net8.0\LineUpGame.AssemblyInfoInputs.cache
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\obj\Debug\net8.0\LineUpGame.AssemblyInfo.cs
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\obj\Debug\net8.0\LineUpGame.csproj.CoreCompileInputs.cache
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\bin\Debug\net8.0\LineUpGame.exe
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\bin\Debug\net8.0\LineUpGame.deps.json
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\bin\Debug\net8.0\LineUpGame.runtimeconfig.json
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\bin\Debug\net8.0\LineUpGame.dll
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\bin\Debug\net8.0\LineUpGame.pdb
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\obj\Debug\net8.0\LineUpGame.dll
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\obj\Debug\net8.0\refint\LineUpGame.dll
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\obj\Debug\net8.0\LineUpGame.pdb
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\obj\Debug\net8.0\LineUpGame.genruntimeconfig.cache
+C:\Users\jennii\source\repos\LineUpGame\LineUpGame\obj\Debug\net8.0\ref\LineUpGame.dll

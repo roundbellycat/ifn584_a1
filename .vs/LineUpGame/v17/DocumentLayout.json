@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jennii\\source\\repos\\ifn584_a1_code_jenniferNgo_n10467246\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B674AC9D-D860-4300-BE90-6E5C63B495CD}|LineUpGame\\LineUpGame.csproj|c:\\users\\jennii\\source\\repos\\ifn584_a1_code_jenniferngo_n10467246\\lineupgame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B674AC9D-D860-4300-BE90-6E5C63B495CD}|LineUpGame\\LineUpGame.csproj|solutionrelative:lineupgame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B674AC9D-D860-4300-BE90-6E5C63B495CD}|LineUpGame\\LineUpGame.csproj|c:\\users\\jennii\\source\\repos\\ifn584_a1_code_jenniferngo_n10467246\\lineupgame\\board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B674AC9D-D860-4300-BE90-6E5C63B495CD}|LineUpGame\\LineUpGame.csproj|solutionrelative:lineupgame\\board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B674AC9D-D860-4300-BE90-6E5C63B495CD}|LineUpGame\\LineUpGame.csproj|c:\\users\\jennii\\source\\repos\\ifn584_a1_code_jenniferngo_n10467246\\lineupgame\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B674AC9D-D860-4300-BE90-6E5C63B495CD}|LineUpGame\\LineUpGame.csproj|solutionrelative:lineupgame\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Board.cs",
+              "DocumentMoniker": "C:\\Users\\jennii\\source\\repos\\ifn584_a1_code_jenniferNgo_n10467246\\LineUpGame\\Board.cs",
+              "RelativeDocumentMoniker": "LineUpGame\\Board.cs",
+              "ToolTip": "C:\\Users\\jennii\\source\\repos\\ifn584_a1_code_jenniferNgo_n10467246\\LineUpGame\\Board.cs",
+              "RelativeToolTip": "LineUpGame\\Board.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAqwMUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T05:07:55.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\jennii\\source\\repos\\ifn584_a1_code_jenniferNgo_n10467246\\LineUpGame\\Game.cs",
+              "RelativeDocumentMoniker": "LineUpGame\\Game.cs",
+              "ToolTip": "C:\\Users\\jennii\\source\\repos\\ifn584_a1_code_jenniferNgo_n10467246\\LineUpGame\\Game.cs",
+              "RelativeToolTip": "LineUpGame\\Game.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAArwA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T06:19:24.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jennii\\source\\repos\\ifn584_a1_code_jenniferNgo_n10467246\\LineUpGame\\Program.cs",
+              "RelativeDocumentMoniker": "LineUpGame\\Program.cs",
+              "ToolTip": "C:\\Users\\jennii\\source\\repos\\ifn584_a1_code_jenniferNgo_n10467246\\LineUpGame\\Program.cs",
+              "RelativeToolTip": "LineUpGame\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T04:20:18.969Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
